@@ -1,7 +1,7 @@
 {
   "name": "I Parry Everything",
   "short_name": "I Parry",
-  "description": "A first-person pixel-art boss rush. Read the tell, parry the blow, then strike back.",
+  "description": "A first-person pixel-art boss rush",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
